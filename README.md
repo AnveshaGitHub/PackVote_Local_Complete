@@ -1,8 +1,6 @@
 # PackVote - AI Powered Travel Planning App 
-
-This is a modified version of PackVote that runs with **zero setup**:
-- No MySQL server needed — swapped for a local SQLite file, created automatically.
-- No login/register step — a demo user is auto-provisioned and auto-loaded in the browser.
+Deployed at : pack-vote-complete.vercel.app (may not work if tokens get expired)
+so here is the local system version of application.
 
 ## 1. Clone / unzip and enter the backend folder
 
